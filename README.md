@@ -20,6 +20,14 @@ source venv/bin/activate
 ```bash
 pip install -r requirements.txt
 ```
+**if above does not work, make sure to create venv with python 3.11**
+```bash
+python3.11 -m venv venv
+```
+**And then install requirements like this:**
+```bash
+python3.11 -m pip install -r requirements.txt
+```
 
 4. **Create a .env file in the project root with the database URL (or rename .env.example):**
 ```bash
